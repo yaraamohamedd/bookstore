@@ -1,0 +1,89 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f1eb;
+}
+
+header {
+    background-color: #4b3028;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+.welcome {
+    text-align: center;
+    padding: 50px;
+    background-color: #e8d8c5;
+}
+
+input {
+    padding: 12px;
+    width: 250px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+.books {
+    text-align: center;
+    padding: 30px;
+}
+
+.book-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.book {
+    background-color: white;
+    padding: 15px;
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+.book img {
+    width: 150px;
+    height: 200px;
+    object-fit: cover;
+}
+
+button {
+    background-color: #4b3028;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #805b49;
+}
+
+.cart {
+    background-color: #e8d8c5;
+    padding: 30px;
+    text-align: center;
+}
+
+#cart-items {
+    list-style: none;
+    padding: 0;
+}
+
+footer {
+    background-color: #4b3028;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
